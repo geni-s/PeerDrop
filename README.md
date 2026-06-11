@@ -2,6 +2,10 @@
 
 Fast and secure peer-to-peer file sharing using WebRTC and Firebase.
 
+## Live Demo
+
+🚀 Try PeerDrop: https://peerdr0p.netlify.app
+
 ## Overview
 
 PeerDrop is a browser-based file sharing application that enables direct peer-to-peer file transfers without uploading files to a central server. The application uses WebRTC DataChannels for file transfer and Firebase Firestore for signaling.
